@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олександра & Микола | Весільне запрошення</title>
+    <meta name="description" content="Запрошуємо вас розділити з нами цей особливий день!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="date-badge">
+                <span>08</span>
+                <span class="month">Серпня</span>
+                <span>2026</span>
+            </div>
+            <h1 class="names">Олександра <span>&</span> Микола</h1>
+            <p class="subtitle">Запрошуємо відсвяткувати створення нашої сім'ї</p>
+            
+            <div class="countdown" id="countdown">
+                <div class="time-block"><span id="days">00</span><p>днів</p></div>
+                <div class="time-block"><span id="hours">00</span><p>годин</p></div>
+                <div class="time-block"><span id="minutes">00</span><p>хвилин</p></div>
+                <div class="time-block"><span id="seconds">00</span><p>секунд</p></div>
+            </div>
+            
+            <a href="#rsvp" class="btn btn-gold">Підтвердити присутність</a>
+        </div>
+        <div class="scroll-down">
+            <div class="mouse"></div>
+        </div>
+    </header>
+
+    <!-- Invitation Text -->
+    <section class="section invitation-text fade-in">
+        <div class="container">
+            <h2 class="section-title">Дорогі гості!</h2>
+            <p class="description">
+                З великою радістю ми запрошуємо вас розділити з нами найщасливіший день у нашому житті — день нашого весілля. 
+                Ваша присутність, посмішки та підтримка стануть найкращим подарунком для нас. 
+                Давайте створимо незабутні спогади разом!
+            </p>
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="section program bg-light fade-in" id="program">
+        <div class="container">
+            <h2 class="section-title">Програма вечора</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">15:30</div>
+                    <div class="content">
+                        <h3>Збір гостей</h3>
+                        <p>Welcome drink, легка музика, фотозона.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">16:00</div>
+                    <div class="content">
+                        <h3>Виїзна церемонія</h3>
+                        <p>Зворушливий момент обміну обітницями та обручками.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">17:00</div>
+                    <div class="content">
+                        <h3>Святковий банкет</h3>
+                        <p>Смачна вечеря, теплі слова, тости.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">19:00</div>
+                    <div class="content">
+                        <h3>Перший танець та розваги</h3>
+                        <p>Танці, конкурси, виступ кавер-бенду.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">22:00</div>
+                    <div class="content">
+                        <h3>Весільний торт</h3>
+                        <p>Солодке завершення вечора під сяйвом бенгальських вогнів.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Section -->
+    <section class="section venue fade-in" id="venue">
+        <div class="container">
+            <h2 class="section-title">Місце проведення</h2>
+            <div class="venue-card">
+                <div class="venue-info">
+                    <h3>Ресторан "Ruby Elegance"</h3>
+                    <p>вул. Вишнева, 15, м. Київ</p>
+                    <p class="venue-desc">Заміський комплекс з чудовим садом і терасою, де ми будемо насолоджуватися святом просто неба.</p>
+                    <a href="#" class="btn btn-outline" onclick="event.preventDefault(); alert('Тут буде посилання на Google Maps');">Прокласти маршрут</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dress Code Section -->
+    <section class="section dress-code bg-light fade-in" id="dress-code">
+        <div class="container">
+            <h2 class="section-title">Дрес-код</h2>
+            <p class="description">
+                Ми будемо вдячні, якщо ви підтримаєте стиль і колірну гаму нашого свята. 
+                Будь ласка, оберіть вечірні або коктейльні вбрання у таких відтінках:
+            </p>
+            <div class="color-palette">
+                <!-- Using SVG hearts like the past user project for a nice touch -->
+                <div class="color-swatch-container">
+                    <svg viewBox="0 0 32 32" class="heart-icon" style="color: #4A0E1C;">
+                        <path d="M16 29.5l-1.36-1.24C5.28 19.8 0 15.02 0 9.1 0 4.28 3.78 0.5 8.6 0.5c2.72 0 5.34 1.28 7.4 3.32C18.06 1.78 20.68 0.5 23.4 0.5 28.22 0.5 32 4.28 32 9.1c0 5.92-5.28 10.7-14.64 19.16L16 29.5z"/>
+                    </svg>
+                    <span class="color-name">Бордовий</span>
+                </div>
+                <div class="color-swatch-container">
+                    <svg viewBox="0 0 32 32" class="heart-icon" style="color: #7A0A1C;">
+                        <path d="M16 29.5l-1.36-1.24C5.28 19.8 0 15.02 0 9.1 0 4.28 3.78 0.5 8.6 0.5c2.72 0 5.34 1.28 7.4 3.32C18.06 1.78 20.68 0.5 23.4 0.5 28.22 0.5 32 4.28 32 9.1c0 5.92-5.28 10.7-14.64 19.16L16 29.5z"/>
+                    </svg>
+                    <span class="color-name">Рубіновий</span>
+                </div>
+                <div class="color-swatch-container">
+                    <svg viewBox="0 0 32 32" class="heart-icon" style="color: #D4AF37;">
+                        <path d="M16 29.5l-1.36-1.24C5.28 19.8 0 15.02 0 9.1 0 4.28 3.78 0.5 8.6 0.5c2.72 0 5.34 1.28 7.4 3.32C18.06 1.78 20.68 0.5 23.4 0.5 28.22 0.5 32 4.28 32 9.1c0 5.92-5.28 10.7-14.64 19.16L16 29.5z"/>
+                    </svg>
+                    <span class="color-name">Золотий</span>
+                </div>
+                <div class="color-swatch-container">
+                    <svg viewBox="0 0 32 32" class="heart-icon" style="color: #EADBC8;">
+                        <path d="M16 29.5l-1.36-1.24C5.28 19.8 0 15.02 0 9.1 0 4.28 3.78 0.5 8.6 0.5c2.72 0 5.34 1.28 7.4 3.32C18.06 1.78 20.68 0.5 23.4 0.5 28.22 0.5 32 4.28 32 9.1c0 5.92-5.28 10.7-14.64 19.16L16 29.5z"/>
+                    </svg>
+                    <span class="color-name">Бежевий</span>
+                </div>
+                <div class="color-swatch-container">
+                    <svg viewBox="0 0 32 32" class="heart-icon" style="color: #FDFBF7; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));">
+                        <path d="M16 29.5l-1.36-1.24C5.28 19.8 0 15.02 0 9.1 0 4.28 3.78 0.5 8.6 0.5c2.72 0 5.34 1.28 7.4 3.32C18.06 1.78 20.68 0.5 23.4 0.5 28.22 0.5 32 4.28 32 9.1c0 5.92-5.28 10.7-14.64 19.16L16 29.5z"/>
+                    </svg>
+                    <span class="color-name">Молочний</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="section rsvp fade-in" id="rsvp">
+        <div class="container">
+            <h2 class="section-title">Зворотній зв'язок</h2>
+            <p class="description mb-4">Будь ласка, підтвердіть вашу присутність до 1 липня 2026 року.</p>
+            
+            <form id="rsvp-form" class="rsvp-form">
+                <div class="form-group">
+                    <label for="name">Ваші ім'я та прізвище</label>
+                    <input type="text" id="name" name="name" required placeholder="Іван та Марія Іванови">
+                </div>
+                <div class="form-group">
+                    <label>Чи зможете ви бути присутніми?</label>
+                    <div class="radio-group border-style">
+                        <label class="radio-label">
+                            <input type="radio" name="attending" value="yes" checked>
+                            <span class="radio-custom"></span>
+                            Так, з радістю!
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="attending" value="no">
+                            <span class="radio-custom"></span>
+                            На жаль, не зможу
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group" id="drinks-group">
+                    <label>Які напої ви віддаєте перевагу?</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label"><input type="checkbox" name="drinks" value="red-wine"> Червоне вино</label>
+                        <label class="checkbox-label"><input type="checkbox" name="drinks" value="white-wine"> Біле вино</label>
+                        <label class="checkbox-label"><input type="checkbox" name="drinks" value="champagne"> Шампанське</label>
+                        <label class="checkbox-label"><input type="checkbox" name="drinks" value="whiskey"> Віскі</label>
+                        <label class="checkbox-label"><input type="checkbox" name="drinks" value="non-alcoholic"> Безалкогольні</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="food">Алергія або особливі побажання щодо їжі?</label>
+                    <textarea id="food" name="food" rows="2" placeholder="Наприклад: вегетаріанське меню, алергія на горіхи..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-gold w-100">Відправити</button>
+            </form>
+            <div id="rsvp-success" class="success-message" style="display: none;">
+                <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--gold-color)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <h3>Дякуємо!</h3>
+                <p>Вашу відповідь успішно збережено.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2 class="footer-names">Олександра & Микола</h2>
+            <p>08.08.2026</p>
+            <div class="footer-rings">
+                <svg viewBox="0 0 64 64" width="40" height="40" stroke="var(--gold-color)" stroke-width="2" fill="none">
+                    <circle cx="24" cy="32" r="16"></circle>
+                    <circle cx="40" cy="32" r="16"></circle>
+                </svg>
+            </div>
+            <p class="footer-credit">Чекаємо на вас!</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
